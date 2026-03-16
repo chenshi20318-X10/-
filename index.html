@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ni Haisha Fortune Telling</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        h1 {
+            margin-bottom: 20px;
+        }
+        #fortune {
+            margin: 20px;
+            padding: 20px;
+            border: 2px solid #0077cc;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #0077cc;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #005fa3;
+        }
+    </style>
+</head>
+<body>
+    <h1>Ni Haisha Fortune Telling</h1>
+    <div id="fortune">Press the button to receive your fortune!</div>
+    <button onclick="getFortune()">Get Fortune</button>
+    <script>
+        const fortunes = [
+            "You will find unexpected fortune in your day.",
+            "A new opportunity will come your way, embrace it.",
+            "Beware of the shadows, there lies an unseen challenge.",
+            "Your kind nature will bring joy to someone in need.",
+            "Change is on the horizon, be ready for new adventures."
+        ];
+
+        function getFortune() {
+            const randomIndex = Math.floor(Math.random() * fortunes.length);
+            const fortuneText = fortunes[randomIndex];
+            document.getElementById('fortune').innerText = fortuneText;
+        }
+    </script>
+</body>
+</html>
